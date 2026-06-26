@@ -22,3 +22,5 @@ chmod +x server-stats.sh
 ###Step 3: Run the script
 ./server-stats.sh
 ``` bash
+
+URL:"https://roadmap.sh/projects/server-stats"
